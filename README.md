@@ -2,6 +2,8 @@
 
 Nine Claude Code commands that take a local business from an empty Google Business Profile to a live website, ranked pages, and social posts that publish themselves.
 
+Want the walkthrough, more free blueprints and the prompts from my other videos? Join the [free Automatable community](https://jonocatliff.com/skool-free/github/local-seo-agent).
+
 Free. This is the whole thing from the video.
 
 ---
@@ -82,3 +84,12 @@ Copy `.env.example` to `.env` and fill them in as you are asked.
 ## Licence
 
 MIT. Use it, change it, ship it.
+
+---
+
+## What's in the paid version
+
+The free blueprints help you build it. The paid community helps you optimize it: internal linking, the client proposal, the context layer (every page sounds like you, not like AI), and 5 live calls a week with me.
+
+Free community and every free blueprint: https://jonocatliff.com/skool-free/github/local-seo-agent
+Paid community, get started on a free 7-day trial: https://jonocatliff.com/skool/github/local-seo-agent
